@@ -1,0 +1,156 @@
+.page-body {
+    background-color: #fdfaf6;
+    color: #4a3f35;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+.cv-container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.cv-header {
+    background-color: #f8e1e7; 
+    padding: 40px;
+    text-align: center;
+    border-bottom: 3px solid #f2c6d1;
+}
+
+.name-title {
+    margin: 0;
+    font-size: 2.5rem;
+    color: #8a5a65;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.job-title {
+    margin: 10px 0 0;
+    font-weight: 300;
+    color: #a07881;
+}
+
+.main-content {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.sidebar {
+    flex: 1;
+    min-width: 250px;
+    background-color: #fef1f3; 
+    padding: 20px;
+    border-radius: 6px;
+}
+
+.content-area {
+    flex: 2;
+    padding: 0 20px 20px 30px;
+}
+
+/* Секції */
+.section {
+    margin-bottom: 30px;
+}
+
+.section-title {
+    color: #8a5a65;
+    border-bottom: 2px solid #f8e1e7;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    font-size: 1.1rem;
+}
+
+.contact-list, .skills-list {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-item {
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+}
+
+.link {
+    color: #a07881;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.link:hover {
+    color: #8a5a65;
+    text-decoration: underline;
+}
+
+.text-p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* Беджі (навички) */
+.skills-badge-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0;
+    list-style: none;
+}
+
+.badge {
+    background-color: #ffffff;
+    border: 1px solid #f2c6d1;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    color: #8a5a65;
+}
+
+/* Картки проектів */
+.project-card {
+    background-color: #fff9fa;
+    border-left: 4px solid #f8e1e7;
+    padding: 15px;
+    margin-bottom: 20px;
+    transition: transform 0.2s;
+}
+
+.project-card:hover {
+    transform: translateX(5px);
+}
+
+.project-name {
+    margin: 0 0 5px 0;
+    color: #8a5a65;
+}
+
+.tech-stack {
+    font-size: 0.85rem;
+    color: #a07881;
+    margin-bottom: 10px;
+}
+
+.cv-footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 0.8rem;
+    color: #b5a4a7;
+    background-color: #fafafa;
+}
+
+@media (max-width: 768px) {
+    .main-content {
+        flex-direction: column;
+    }
+    .content-area {
+        padding: 20px 0;
+    }
+}

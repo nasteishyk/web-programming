@@ -1,48 +1,97 @@
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="description" content="CV Анастасії Клецко">
-    <meta name="author" content="Анастасія Клецко">
-    <title>CV - Анастасія Клецко</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Anastasiia Kletsko</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="page-body">
 
-<header>
-    <h1>Анастасія Клецко</h1>
-    <p>Студентка Львівської політехніки</p>
-</header>
+<div class="cv-container">
+    <header class="cv-header">
+        <h1 class="name-title">Anastasiia Kletsko</h1>
+        <h2 class="job-title">Front-End Developer</h2>
+    </header>
 
-<section>
-    <h2>Контактна інформація</h2>
-    <p>Email: anastasiia.kletsko.kb.2024@gmail.com</p>
-    <p>Місто: Львів</p>
-</section>
+    <div class="main-content">
+        <aside class="sidebar">
+            <section class="section">
+                <h3 class="section-title">Contact Me</h3>
+                <ul class="contact-list">
+                    <li class="contact-item"><strong>Phone:</strong> +380-967-263-302</li>
+                    <li class="contact-item"><strong>Email:</strong> <a href="mailto:nastasia.kletsko@gmail.com" class="link">nastasia.kletsko@gmail.com</a></li>
+                    <li class="contact-item"><strong>LinkedIn:</strong> 
+                        <a href="https://www.linkedin.com/in/anastasiia-kletsko" target="_blank" class="link">anastasiia-kletsko</a>
+                    </li>
+                    <li class="contact-item"><strong>Location:</strong> Lviv, Ukraine</li>
+                </ul>
+            </section>
 
-<section>
-    <h2>Освіта</h2>
-    <p>Національний університет "Львівська політехніка"</p>
-    <p>Спеціальність: Кібербезпека</p>
-</section>
+            <section class="section">
+                <h3 class="section-title">Languages</h3>
+                <ul class="skills-list">
+                    <li class="skill-item">English – Intermediate</li>
+                    <li class="skill-item">Ukrainian – Native</li>
+                </ul>
+            </section>
+            
+            <section class="section">
+                <h3 class="section-title">Skills</h3>
+                <ul class="skills-badge-list">
+                    <li class="badge">HTML / CSS</li>
+                    <li class="badge">JavaScript</li>
+                    <li class="badge">React / Next.js</li>
+                    <li class="badge">Git / GitHub</li>
+                    <li class="badge">SQL</li>
+                    <li class="badge">Figma</li>
+                </ul>
+            </section>
+        </aside>
 
-<section>
-    <h2>Навички</h2>
-    <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>Git</li>
-        <li>JavaScript</li>
-    </ul>
-</section>
+        <main class="content-area">
+            <section class="section">
+                <h3 class="section-title">Summary</h3>
+                <p class="text-p">
+                    Front-End Developer with solid hands-on experience in HTML, CSS,
+                    JavaScript, React, and Next.js. Skilled in building responsive,
+                    accessible, and user-friendly interfaces and single-page applications.
+                </p>
+            </section>
 
-<section>
-    <h2>Досвід роботи</h2>
-    <p>Навчальні проєкти з веб-розробки</p>
-</section>
+            <section class="section">
+                <h3 class="section-title">Project Experience</h3>
+                <article class="project-card">
+                    <h4 class="project-name">EcoTote</h4>
+                    <p class="tech-stack"><strong>Technologies:</strong> HTML, CSS, JS, Vite</p>
+                    <p class="text-p">Scrum Master & Developer. Implemented responsive layouts and optimized performance.</p>
+                </article>
 
-<footer>
-    <p>2026</p>
-</footer>
+                <article class="project-card">
+                    <h4 class="project-name">Booksy</h4>
+                    <p class="tech-stack"><strong>Technologies:</strong> HTML, CSS, JS, Vite</p>
+                    <p class="text-p">Developer. Developed dynamic categories, filtering, and dropdown menus.</p>
+                </article>
+            </section>
+
+            <section class="section">
+                <h3 class="section-title">Education</h3>
+                <div class="education-item">
+                    <p class="edu-title"><strong>Fullstack Developer</strong></p>
+                    <p class="edu-info">IT School GoIT (2025–2026)</p>
+                </div>
+                <div class="education-item">
+                    <p class="edu-title"><strong>Cybersecurity, Bachelor’s</strong></p>
+                    <p class="edu-info">Lviv Polytechnic National University (2024–2028)</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer class="cv-footer">
+        <p class="footer-text">© 2026 Anastasiia Kletsko</p>
+    </footer>
+</div>
 
 </body>
 </html>
